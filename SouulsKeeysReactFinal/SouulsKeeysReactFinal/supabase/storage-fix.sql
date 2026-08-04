@@ -1,0 +1,2 @@
+-- Atajo: ejecuta el archivo storage.sql completo (mismas políticas actualizadas).
+-- Luego cierra sesión en la web, vuelve a entrar e intenta subir el logo otra vez.
